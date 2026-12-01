@@ -34,7 +34,7 @@ function MyMap({ my_map }) {
     { href: link_camera, icon: IoCameraOutline,   label: "Photos"    },
     { href: link_video,  icon: IoVideocamOutline, label: "Video"     },
     { href: link_folder, icon: IoMapOutline,      label: "Reference" },
-    { href: link_gpx,    icon: IoAnalyticsOutline,     label: "Tracking"       },
+    { href: link_gpx,    icon: IoAnalyticsOutline,     label: "Animation"       },
   ];
 
   const activeLinks = links.filter(({ href }) => href);
